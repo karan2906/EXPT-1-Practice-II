@@ -43,4 +43,4 @@ WHERE dept_id IN (
             GROUP BY dept_id
                 HAVING COUNT(*) > 2
                 );
-GRANT SELECT ON Courses TO 'viewer_user'@'localhost';
+GRANT SELECT ON Courses TO 'user_43smhx57s'@'20.197.46.35';
